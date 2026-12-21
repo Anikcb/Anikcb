@@ -8,7 +8,7 @@
 <p align="left"> <a href="https://twitter.com/anik33122906" target="blank"><img src="https://img.shields.io/twitter/follow/anik33122906?logo=twitter&style=for-the-badge" alt="anik33122906" /></a> </p>
 
 - 💬 Ask me about **Data Science/AI/Web Development**
-- 📝 I write articles on [brain Station 404!](https://brainstation10.blogspot.com/)
+- 📝 I write articles on [medium](https://medium.com/@double_zero)
 - 📷 I make videos on [Youtube](https://www.youtube.com/channel/UCJcScWVF3x1CLEg-XpvCXVw)
 
 - ⚡ Fun fact **Love to learn , Think , Implement**
